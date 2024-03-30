@@ -1,7 +1,7 @@
 # Welcome to the Event Horizon
 
 ### Use cases
-1. Normal user
+1. Event Organizer
    1. [User Registration](https://github.com/RahulFernando/event-horizon/wiki/User-Registration)
    2. [User authentication](https://github.com/RahulFernando/event-horizon/wiki/User-Authentication)
    3. [User profile details view and update](https://github.com/RahulFernando/event-horizon/wiki/User-Profile-Details-View-and-Update)
