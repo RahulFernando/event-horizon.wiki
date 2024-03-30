@@ -4,8 +4,8 @@
 | Description | This use case describes the process of creating new event|
 | Preconditions | The user is authenticated and logged into the system.
 | Main Flows | 1. The user click new event button
-|            | 2. The System redirect user to event create page.
-|             | 3. Use then enter the event details 
+|            | 2. The system redirect user to event create page.
+|             | 3. The user enter the event details:
 |             | *a. Event Name* |
 |             | *b. Date & Time* |
 |             | *c. Location* |
