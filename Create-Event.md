@@ -10,7 +10,11 @@
 |             | *b. Date & Time* |
 |             | *c. Location* |
 |             | *d. Description* |
-|             | 4. User submit the event
+|             | 4. User click next button.
+|             | 5. System redirect user to vendor list page.
+|             | 6. User search vendors by applying filters.
+|             | 7. Add one or more vendors to the event.
+|             | 8. User submit the event.
 | Alternative Flows | - If details are not finalized, user can save event as the draft.
 | Post-conditions | - Created event will be listed in the events page.
 | Exceptions | - If the entered details are incorrect, system notifies the user.
