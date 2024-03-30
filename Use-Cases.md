@@ -1,4 +1,8 @@
 # Welcome to the Event Horizon
 
 ### Use cases
-* [Normal User Use Cases](https://github.com/RahulFernando/event-horizon/wiki/User-User-Cases)
+1. Normal user
+   1. [User Registration](https://github.com/RahulFernando/event-horizon/wiki/User-Registration)
+   2. [User authentication](https://github.com/RahulFernando/event-horizon/wiki/User-Authentication)
+   3. [User profile details view and update](https://github.com/RahulFernando/event-horizon/wiki/User-Profile-Details-View-and-Update)
+   4. [View and search gigs posted by vendors](https://github.com/RahulFernando/event-horizon/wiki/View-and-Search-Gigs-Posted-by-Vendors)
