@@ -1,6 +1,6 @@
-| Use Case | View and Search Gigs Posted by Vendors |
+| Use Case | View and Search Gigs Posted by Service Provider |
 | :------- | :------------------------------------- |
-| Actors   | Event Organizer, Service Provoder |
+| Actors   | Event Organizer, Service Provider |
 | Description | This use case outlines the process for users to view and search gigs (services) posted by vendors within the system. Users can browse available gigs and search for specific ones based on criteria such as keywords, category, or location.
 | Preconditions | - The user is logged into the system.
 |               | - The user navigates to the home page or all gigs page.
