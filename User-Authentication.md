@@ -1,6 +1,6 @@
 | Use Case | User Authentication |
 | :------- | :------------------ |
-| Actors   | Registered User
+| Actors   | Event Organizer, Service Provider
 | Description | This use case describes the process of user authentication 
 | Precondition | - The user is registered in the system
 |              | - The user access the login page
