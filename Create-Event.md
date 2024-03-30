@@ -11,8 +11,8 @@
 |             | *c. Location* |
 |             | *d. Description* |
 |             | 4. User click next button.
-|             | 5. System redirect user to vendor list page.
-|             | 6. User search vendors by applying filters.
+|             | 5. System redirect user to gig list page.
+|             | 6. User search gigs or vendor by applying filters.
 |             | 7. Add one or more vendors to the event.
 |             | 8. User submit the event.
 | Alternative Flows | - If details are not finalized, user can save event as the draft.
