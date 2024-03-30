@@ -1,6 +1,6 @@
 | Use Case | User Profile View and Update |
 | :------- | :--------------------------- |
-| Actors   | Authenticated User |
+| Actors   | Normal User |
 | Description | This use case describes the process of viewing and updating user profile details. Upon successful authentication, the user can access their profile from the header navigation. The profile page allows the user to view their existing details and update any relevant information.
 | Preconditions | - The user is authenticated and logged into the system.
 |               | - The user navigates to the profile page.
