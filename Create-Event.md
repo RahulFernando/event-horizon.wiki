@@ -15,6 +15,6 @@
 |             | 6. User search gigs or vendor by applying filters.
 |             | 7. Add one or more vendors to the event.
 |             | 8. User submit the event.
-| Alternative Flows | - If details are not finalized, user can save event as the draft.
+| Alternative Flows | - If details are not finalized, user can save event as a draft.
 | Post-conditions | - Created event will be listed in the events page.
 | Exceptions | - If the entered details are incorrect, system notifies the user.
