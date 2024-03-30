@@ -1,4 +1,4 @@
-| Use Case      | Pay Advance Payment |
+| Use Case      | Make a Payment |
 | :------------- | :---------------- |
 | Actors | Event Organizer, Service Provider
 | Description | This use case describes the process payment |
