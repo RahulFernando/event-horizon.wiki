@@ -2,7 +2,7 @@
 | :------------- | :---------------- |
 | Actors | Normal User
 | Description | This use case describes the process of creating new event|
-| Preconditions | The user logged into system 
+| Preconditions | The user is authenticated and logged into the system.
 | Main Flows | 1. The user click new event button
 |             | 2. Use then enter the event details 
 |             | *a. Event Name* |
