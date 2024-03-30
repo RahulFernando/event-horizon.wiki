@@ -1,0 +1,15 @@
+| Use Case      | Create Event |
+| :------------- | :---------------- |
+| Actors | Normal User
+| Description | This use case describes the process of creating new event|
+| Preconditions | The user logged into system 
+| Main Flows | 1. The user click new event button
+|             | 2. Use then enter the event details 
+|             | *a. Event Name* |
+|             | *b. Date & Time* |
+|             | *c. Location* |
+|             | *d. Description* |
+|             | 3. User submit the event
+| Alternative Flows | - If details are not finalized, user can save event as the draft.
+| Post-conditions | - Created event will be listed in the events page.
+| Exceptions | - If the entered details are incorrect, system notifies the user.
