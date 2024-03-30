@@ -10,6 +10,6 @@
 |             | 4. User submit the modified event details.
 |             | 5. System validate details and save updated details.
 | Alternative Flows | - If any required fields are empty or contains invalid data, the system prompts user to correct the errors
-|             | - If there are technical issues during registration (e.g. network failure, server err) the system prompts an error message and ask user to try again.
+|             | - If there are technical issues during update (e.g. network failure, server err) the system prompts an error message and ask user to try again.
 | Post-conditions | - System display update event.
 | Exceptions | 
