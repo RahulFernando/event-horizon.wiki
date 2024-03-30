@@ -1,6 +1,6 @@
 | Use Case      | Create Event |
 | :------------- | :---------------- |
-| Actors | Normal User
+| Actors | Event Organizer
 | Description | This use case describes the process of creating new event|
 | Preconditions | The user is authenticated and logged into the system.
 | Main Flows | 1. The user click new event button
