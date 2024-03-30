@@ -9,3 +9,4 @@
    5. [Create event](https://github.com/RahulFernando/event-horizon/wiki/Create-Event)
    6. [View and Update Event](https://github.com/RahulFernando/event-horizon/wiki/View-and-Update-Event)
    7. [Chat with Service Provider](https://github.com/RahulFernando/event-horizon/wiki/Chat-with-Service-Provider)
+   8. [Make a Payment](https://github.com/RahulFernando/event-horizon/wiki/Make--a-Payment)
