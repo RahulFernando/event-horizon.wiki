@@ -5,5 +5,5 @@
    1. [User Registration](https://github.com/RahulFernando/event-horizon/wiki/User-Registration)
    2. [User authentication](https://github.com/RahulFernando/event-horizon/wiki/User-Authentication)
    3. [User profile details view and update](https://github.com/RahulFernando/event-horizon/wiki/User-Profile-Details-View-and-Update)
-   4. [View and search gigs posted by vendors](https://github.com/RahulFernando/event-horizon/wiki/View-and-Search-Gigs-Posted-by-Vendors)
+   4. [View and search gigs posted by vendors](https://github.com/RahulFernando/event-horizon/wiki/View-and-Search-Gigs-Posted-by-Service-Providers)
    5. [Create event](https://github.com/RahulFernando/event-horizon/wiki/Create-Event)
