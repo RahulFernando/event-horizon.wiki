@@ -1,6 +1,6 @@
 | Use Case      | User Registration |
 | :------------- | :---------------- |
-| Actors | Normal User, Vendor
+| Actors | Event Organizer, Service Provider
 | Description | This use case describes the process of registering new user into the system, distinguishing between normal users and vendors.|
 | Preconditions | The user access the registration page 
 | Main Flows | 1. The user selects the desired registration type: 
